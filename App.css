@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  min-height: 80vh;
+  padding: 20px;
+}
+
+.header,
+.footer {
+  background: #1ae72b;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.header nav a {
+  color: rgb(43, 23, 158);
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.search-box {
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 8px;
+  margin: 5px;
+}
+
+.search-box button {
+  padding: 8px 12px;
+  margin: 5px;
+}
+
+.meal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.meal-card {
+  border: 1px solid #d27108;
+  padding: 10px;
+  text-align: center;
+}
+
+.meal-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.details img {
+  width: 350px;
+  max-width: 100%;
+}
